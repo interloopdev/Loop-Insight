@@ -18,3 +18,5 @@ __pycache__/
 *.pyc
 appsettings.Development.json
 .vscode/
+
+data/chroma_db/
