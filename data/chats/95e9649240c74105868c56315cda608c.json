@@ -1,0 +1,16 @@
+{
+  "id": "95e9649240c74105868c56315cda608c",
+  "title": "SUM CASE WHEN ST.ITEMTYPECODE = 'SEG' AN...",
+  "created": "2026-12-10T10:52:19",
+  "updated": "2026-12-10T10:53:53",
+  "messages": [
+    {
+      "role": "user",
+      "content": "SUM CASE WHEN ST.ITEMTYPECODE = 'SEG' AND ST.TEMPLATECODE = 'STI' AND ST.LOGICALWAREHOUSECODE =ILDSEG' THEN ST.BASEPRIMARYQUANTITY ELSE 0 END) AS LDP_QTY, could you correct the qry ?"
+    },
+    {
+      "role": "assistant",
+      "content": "The query you provided appears to be using IBM DB2 SQL syntax. However, I noticed a few potential issues:\n\n1. The `ST` table seems to be a shortened version of a longer table name. Please ensure that the full table name is used consistently throughout the query.\n2. The `ST.ITEMTYPECODE`, `ST.TEMPLATECODE`, and `ST.LOGICALWAREHOUSECODE` columns are likely part of a larger data model. Please verify that these column names are correct and consistent with the rest of the query.\n3. The `ILDSEG` value in the `LOGICALWAREHOUSECODE` column is likely a constant or a predefined value. Please ensure that this value is correct and consistent with the rest of the query.\n\nAssuming that the above issues are resolved, here is a corrected version of the query:\n\n```sql\nSELECT \n    SUM(CASE WHEN ST.ITEMTYPECODE = 'SEG' \n              AND ST.TEMPLATECODE = 'STI' \n              AND ST.LOGICALWAREHOUSECODE = 'ILDSEG' \n              THEN ST.BASEPRIMARYQUANTITY \n              ELSE 0 END) AS LDP_QTY\nFROM \n    [YourTableName];\n```\n\nPlease replace `[YourTableName]` with the actual name of the table containing the `ST` table.\n\nIf you're still experiencing issues, please provide more information about the `ST` table and its structure, and I'll be happy to help further."
+    }
+  ]
+}

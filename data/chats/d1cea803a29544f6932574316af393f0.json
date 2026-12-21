@@ -1,0 +1,12 @@
+{
+  "id": "d1cea803a29544f6932574316af393f0",
+  "title": "If project NS-26-1001 requires 20,000 la...",
+  "created": "2026-12-11T15:10:20",
+  "updated": "2026-12-11T15:10:20",
+  "messages": [
+    {
+      "role": "user",
+      "content": "If project NS-26-1001 requires 20,000 labels, is the available inventory sufficient?"
+    }
+  ]
+}

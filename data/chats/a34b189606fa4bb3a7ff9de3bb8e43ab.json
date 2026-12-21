@@ -1,0 +1,24 @@
+{
+  "id": "a34b189606fa4bb3a7ff9de3bb8e43ab",
+  "title": "What is the name of the company?",
+  "created": "2026-12-11T15:11:57",
+  "updated": "2026-12-11T15:14:49",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the name of the company?"
+    },
+    {
+      "role": "assistant",
+      "content": "The name of the fictional company in this dataset is Northstar Apparel. It's a garment manufacturing company located in Lahore, Pakistan."
+    },
+    {
+      "role": "user",
+      "content": "Which project has the highest finishing completion percentage?"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the information provided in the documents:\n\n- For NS-26-1002: Finishing completion is 4,500 / 15,000 = 30%.\n- For NS-26-1003: Finishing completion is 7,500 / 12,500 = 60%.\n- For NS-26-1004: Finishing completion is 6,400 / 8,000 = 80%.\n\nThe project with the highest finishing completion percentage is **NS-26-1004** at 80%."
+    }
+  ]
+}
